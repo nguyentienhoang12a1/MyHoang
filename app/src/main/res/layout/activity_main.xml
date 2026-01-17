@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+    <!-- Ung dung 1-->
+<!--    <EditText-->
+<!--        android:id="@+id/editText"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Nhập tên của bạn" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/btnGreen"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        android:text="Click me" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvResult"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Kết quả sẽ hiển thị ở đây"-->
+<!--        android:textSize="18sp"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        android:textStyle="bold" />-->
+
+        <!--Ung dung 2-->
+        <!--<TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chuong Trinh Tinh Toan"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textColor="#3F51B5FF"
+            android:layout_marginTop="10dp" />
+        <EditText
+            android:id="@+id/editTextA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhap so a"
+            android:inputType="number"
+            android:layout_marginTop="10dp" />
+        <EditText
+            android:id="@+id/editTextB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhap so b"
+            android:inputType="number"
+            android:layout_marginTop="10dp"/>
+        <Button
+            android:id="@+id/buttonTinh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tinh Toan"/>
+        <TextView
+            android:id="@+id/TextViewKetQua"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ket Qua"
+            android:textSize="18sp"
+            android:textColor="#E91E63FF"
+            android:layout_marginTop="10dp"/> -->
+
+<!--    Luỵen 3-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Goi dien thoai"
+            android:textSize="30sp"
+            android:textColor="#F44336FF"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/EditTextSoDienThoai"
+            android:layout_width="300dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/black"
+            android:gravity="center"
+            android:text="Nhap so dien thoai ..."
+            android:textColor="#FFFFFFFF"
+            android:textSize="20sp"/>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/So1"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:backgroundTint="#aea672"
+                android:textColor="@color/black"
+                android:text="1"
+                android:textSize="20sp"
+                />
+            <Button
+                android:id="@+id/So2"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:backgroundTint="#aea672"
+                android:layout_marginLeft="30sp"
+                android:layout_marginRight="30sp"
+                android:text="2"
+                android:textColor="@color/black"
+                android:textSize="20sp"/>
+            <Button
+                android:id="@+id/So3"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:backgroundTint="#aea672"
+                android:text="3"
+                android:textColor="@color/black"
+                android:textSize="20sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/So4"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:backgroundTint="#aea672"
+                android:text="4"
+                android:textSize="20sp"
+                android:textColor="@color/black"/>
+            <Button
+                android:id="@+id/So5"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp"
+                android:backgroundTint="#aea672"
+                android:text="5"
+                android:textSize="20sp"
+                android:textColor="@color/black"/>
+            <Button
+                android:id="@+id/So6"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:text="6"/>
+        </LinearLayout>
+
+</LinearLayout>
